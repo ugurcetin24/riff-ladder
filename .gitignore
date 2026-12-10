@@ -1,0 +1,26 @@
+# Build and IDE files
+**/bin/
+**/obj/
+**/publish/
+artifacts/
+.vs/
+.idea/
+*.user
+*.suo
+*.pdb
+
+# Local practice data and test output
+test-data*/
+test-video*/
+ladder.json*
+media/
+backups/
+browser/
+web/
+last-error.txt
+test-results.txt
+test-failure.txt
+test-ui-preview.png
+video-test-*.txt
+video-test-*.json
+*.tmp

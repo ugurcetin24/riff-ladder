@@ -1,0 +1,61 @@
+RIFF LADDER — Riff & Solo Practice
+
+BAŞLAT
+RiffLadder.exe dosyasına çift tıkla.
+Windows x64, .NET 10 Desktop Runtime ve video için Microsoft Edge WebView2 Runtime gerekir.
+Bu bilgisayarda ikisi de mevcut. Kart, TAB ve metronom çevrimdışı çalışır.
+YouTube videoları internet bağlantısı gerektirir.
+
+İLK KARTIN
++ Yeni riff düğmesine bas.
+İsim, isteğe bağlı şarkı ve çalışacağın bölümü yaz.
+Çalışma BPM, hedef BPM, artış adımı ve tur uzunluğunu belirle.
+30–240 BPM, 1–30 BPM artış ve 1–16 ölçü desteklenir. Ölçüler 4/4'tür.
+İstersen TAB görseli veya video linki ile başlangıç/bitiş aralığı ekle.
+Zamanı 01:12 gibi dk:sn biçiminde yaz. Saat:dk:sn de kullanılabilir.
+
+TAB GÖRSELİ
+PNG, JPG veya BMP ekleyebilirsin. Görselin bir kopyası saklanır.
+Kartta TAB sekmesini aç. Bölge seç ile fareni sürükleyerek ölçüleri işaretle.
+Bu bölgeyi kullan düğmesi seçimi kaydeder. Tam TAB düğmesi tüm görseli gösterir.
+Görsel sınırı 30 MB / 40 megapikseldir.
+
+VİDEO
+YouTube bağlantısını ve aralığı kaydettikten sonra Video sekmesine geç.
+Videoyu yükle, ardından videonun oynat düğmesine bas.
+Seçili aralığı döndür açıksa başlangıç ve bitiş arasında tekrar oynatılır.
+Bazı videolar yayıncı veya YouTube kısıtlamaları nedeniyle uygulama içinde oynatılamaz.
+Bu durumda Tarayıcıda aç düğmesini kullan. Diğer video bağlantıları da tarayıcıda açılır.
+Metronom BPM'si videonun oynatma hızını otomatik değiştirmez.
+
+ÇALIŞMA
+Turu başlat ile metronomu aç. İstersen 1 ölçü hazırlık vuruşunu kapat.
+Boşluk: başlat / duraklat. Esc: çalışan turu duraklat.
+Tur bitince Temizdi ile kaydet: sonraki tempo seçtiğin adım kadar artar.
+Hedef geçilmez; hedefteysen aynı tempoda devam edersin.
+Tekrar çalış ile kaydet: tur günlüğe eklenir, tempo aynı kalır.
+Temizliği sen değerlendirirsin; uygulama çaldığını dinleyip puanlamaz.
+Her riff için en iyi temiz tempo, hedef ilerlemesi ve son turlar gösterilir.
+Günlük ekranında tüm turlar ve son 14 günün çalışma grafiği bulunur.
+
+VERİLER VE YEDEK
+%LOCALAPPDATA%\RiffLadder klasöründe saklanır.
+Veri klasörü düğmesi bu klasörü açar.
+ladder.json ana kayıt; ladder.json.bak önceki sürümdür.
+backups klasöründe son 30 otomatik anlık kayıt tutulur.
+media klasörü TAB görsellerinin kopyalarını içerir.
+Yarım tur yaklaşık 5 saniyede bir ve normal kapanışta kaydedilir.
+Yeniden açılınca yarım tur duraklatılmış olarak geri gelir.
+Ana dosya bozulursa en yeni sağlam yedek denenir; hasarlı dosya korunur.
+
+Yedek al: kartları, çalışma geçmişini ve TAB görsellerini tek ZIP'e koyar.
+Yedek yükle: mevcut kayıtları silmeden birleştirir; aynı kayıtları çoğaltmaz.
+Mevcut kartların ayarları ve yerel yarım tur korunur.
+Disk arızasına karşı ara sıra ZIP yedeğini başka bir diske veya kendi bulut klasörüne kopyala.
+
+BEKLENMEYEN HATA
+Arayüzde beklenmeyen bir hata olursa uygulama durur; tekrar tekrar pencere açmaz.
+Hata ayrıntısı veri klasöründeki last-error.txt dosyasına yazılır.
+
+KAYNAK VE DOĞRULAMA
+RiffLadder-Kaynak.zip kaynak kodunu ve derleme yönergelerini içerir.
